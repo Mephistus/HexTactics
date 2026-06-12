@@ -2,7 +2,7 @@
 
 A turn-based tactics game on a **hex grid** ported from Clickteam Fusion 2.5+ to Unity.
 
-## 🧠 Algorithms Showcased
+## Algorithms Showcased
 
 ### BFS — Movement Range Flood Fill
 `Assets/Scripts/Pathfinding/BFSPathfinder.cs`
@@ -19,7 +19,7 @@ destination tile. The BFS already writes predecessor pointers into the pathing
 grid (`TileSetPathing`); Dijkstra reconstructs the shortest-cost route by walking
 those pointers backward from the destination to the origin.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Assets/
@@ -65,7 +65,7 @@ Assets/
     UnitStats/               — Place UnitStats ScriptableObject assets here
 ```
 
-## ▶️ How to Run
+## How to Run
 1. Open project in Unity 2022 LTS or newer.
 2. Open `Assets/Scenes/BattleScene.unity`.
 3. Attach `GameManager` to an empty GameObject.
